@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash -n lifx.30s.sh)",
+      "Bash(shellcheck:*)",
+      "Bash(./scripts/build-icons.sh)",
+      "Bash(./scripts/build-notifier.sh)",
+      "Bash(./scripts/build-notifier.sh --icon)"
+    ],
+    "deny": [
+      "Bash(security find-generic-password:*)"
+    ]
+  }
+}
